@@ -1,45 +1,41 @@
-# Hi, I'm Victor 👋
+# Victor Cordeiro
 
-Backend engineer from Recife, Brazil. I work on the unglamorous half of SaaS:
-auth, permissions, billing, the stuff that pages you at 3am. Lately with a
-growing pile of applied AI on top.
+Backend engineer from Recife, Brazil. I build multi-tenant SaaS platforms, mostly
+around security, access control and applied AI.
 
-### What I've been up to
+### Work
 
-**Authorization, the hard way.** Replaced fixed Keycloak roles with granular
-multi-tenant RBAC and migrated it in production with zero downtime, running two
-authz engines side by side behind a feature flag until the cutover. Exactly as
-nerve-racking as it sounds. It's also what let the product be sold whitelabel,
-since every client now manages their own roles instead of waiting on a deploy.
+**Authorization.** Replaced fixed Keycloak roles with granular multi-tenant RBAC
+and migrated it in production with zero downtime, running both authz engines in
+parallel behind a feature flag until the cutover. It's what made the product
+sellable whitelabel: every client manages their own roles instead of waiting on a
+deploy.
 
-**Security that ships.** Led an OWASP Top 10 hardening pass across three
-production apps, and moved sessions out of browser-stored JWTs into encrypted
-httpOnly cookies behind a BFF.
+**Security.** Led an OWASP Top 10 hardening pass across three production apps.
+Moved sessions from browser-stored JWTs to encrypted httpOnly cookies behind a
+BFF.
 
-**Real-time AI on a budget.** Built a social listening product solo: live chat
-ingestion, sentiment analysis, auditable moderation. A heuristic-to-LLM cascade
-keeps inference at ~$0.25 per hour of stream analyzed, and it degrades to a local
-classifier when the provider goes down instead of just giving up.
+**Real-time AI.** Built a social listening product on my own: live chat
+ingestion, sentiment analysis and auditable moderation. A heuristic-to-LLM
+cascade keeps inference at ~$0.25 per hour of stream analyzed, and falls back to
+a local classifier when the provider is down.
 
-**Automation.** RPA and scraping pipelines. I've automated more government
-websites than I'd like to admit.
+**Automation.** Two years on API reliability and process automation: RPA with
+Puppeteer and OCR, async pipelines on AWS, parallel scraping in Node.js.
 
 ### Stack
 
-`TypeScript` `Node.js` `NestJS` `PostgreSQL` `MongoDB` `ClickHouse` `Redis`
-`React` `Next.js` `AWS` `Docker` `Keycloak/OIDC` `Jest`
+TypeScript, Node.js, NestJS, PostgreSQL, MongoDB, ClickHouse, Redis, React,
+Next.js, AWS, Docker, Keycloak/OIDC, Jest. Some Python.
 
-Mostly TypeScript, some Python. Hexagonal architecture when the domain earns it,
-plain modules when it doesn't.
+### Now
 
-### Currently
+Platform security on a B2B SaaS, plus an AI product end to end. Open to backend
+and platform roles, remote or hybrid.
 
-Splitting my time between platform security on a B2B SaaS and building an AI
-product end to end. Open to backend and platform roles, remote or hybrid.
+Personal project: [pixorld.com](https://pixorld.com)
 
-Also keeping [pixorld.com](https://pixorld.com) alive in my spare time.
-
-### Say hi
+### Contact
 
 [LinkedIn](https://linkedin.com/in/vitorcordeiru) ·
 [victorcordeiro.contact@gmail.com](mailto:victorcordeiro.contact@gmail.com)
