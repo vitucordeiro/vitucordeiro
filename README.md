@@ -1,4 +1,4 @@
-# Victor Cordeiro
+# About me
 
 Backend engineer from Recife, Brazil. I build multi-tenant SaaS platforms, mostly
 around security, access control and applied AI.
