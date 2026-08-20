@@ -33,8 +33,6 @@ Next.js, AWS, Docker, Keycloak/OIDC, Jest. Some Python.
 Platform security on a B2B SaaS, plus an AI product end to end. Open to backend
 and platform roles, remote or hybrid.
 
-Personal project: [pixorld.com](https://pixorld.com)
-
 ### Contact
 
 [LinkedIn](https://linkedin.com/in/vitorcordeiru) ·
