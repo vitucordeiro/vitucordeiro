@@ -31,6 +31,18 @@ from 1.32 GB to 255 MB.
 async pipelines on AWS (S3, Lambda, SQS), and parallel scraping of up to 14
 sources in Node.js.
 
+### Projects
+
+- **[Alertribuna](https://alertribuna.tech)** (private code). Legal alert SaaS
+  that streams Brazil's national judicial gazette every day and tells each
+  lawyer what was published about their cases. NestJS, Prisma, PostgreSQL.
+- **[tolper](https://github.com/vitucordeiro/tolper)**. GitHub App that answers
+  issue comments with an LLM, driven by webhooks. Node.js, Octokit, OpenAI.
+- **[genmusic-back](https://github.com/vitucordeiro/genmusic-back)** and
+  **[genmusic-front](https://github.com/vitucordeiro/genmusic-front)**. Turns a
+  mood described in plain words into a Spotify playlist. NestJS, Gemini,
+  Spotify Web API, Next.js.
+
 ### AI
 
 - **In products:** LLM integration (OpenAI, Gemini), RAG, heuristic-to-LLM
@@ -45,17 +57,17 @@ sources in Node.js.
 | --- | --- |
 | Languages | TypeScript, JavaScript, SQL |
 | Back end | Node.js, NestJS, Express, Prisma, TypeORM, BullMQ, REST, webhooks, SSE |
-| Front end | React, Next.js (App Router, Server Components), React Native
+| Front end | React, Next.js (App Router, Server Components), React Native |
 | Data | PostgreSQL, Redis, MongoDB, ClickHouse |
 | Cloud and infra | AWS (S3, Lambda, SQS, EKS), Docker, GitHub Actions |
 | Security | OWASP Top 10, RBAC, OAuth 2.0 / OIDC, Keycloak, BFF sessions, LGPD |
 | AI | LLMs (OpenAI, Gemini), RAG, cost control, MCP, AI coding agents |
-| Testing | Jest |
+| Testing | Jest, Vitest |
 | Automation | Puppeteer, OCR, RPA, web scraping |
 
 ### Now
 
-Platform and security work on a B2B multi-tenant SaaS, and running Alertrib
+Platform and security work on a B2B multi-tenant SaaS, and running Alertribuna
 end to end.
 
 ### Contact
